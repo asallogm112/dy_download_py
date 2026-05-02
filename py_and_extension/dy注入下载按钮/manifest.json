@@ -1,0 +1,18 @@
+{
+	"manifest_version": 3,
+	"name": "抖音下载按钮",
+	"version": "2.0",
+	"description": "基于 f2 后端的抖音视频下载增强插件",
+	"permissions": [
+		"activeTab"
+	],
+	"host_permissions": [
+		"http://127.0.0.1:5001/*",
+		"https://www.douyin.com/*"
+	],
+	"content_scripts": [{
+		"matches": ["https://www.douyin.com/*"],
+		"js": ["content.js"],
+		"run_at": "document_idle"
+	}]
+}

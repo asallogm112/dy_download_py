@@ -1,0 +1,10 @@
+2026-04-12 15:44:12,169 - f2-trace - ERROR - Traceback (most recent call last):
+  File "/Users/chen/Desktop/抖音f2下载/f2_github/f2/f2/crawlers/base_crawler.py", line 201, in _fetch_get_json
+    response = await self.get_fetch_data(endpoint)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/chen/Desktop/抖音f2下载/f2_github/f2/f2/crawlers/base_crawler.py", line 283, in get_fetch_data
+    raise APIRetryExhaustedError(
+    ...<6 lines>...
+    )
+f2.exceptions.api_exceptions.APIRetryExhaustedError: 获取端点数据失败，重试次数达到上限。代理：{'http://': None, 'https://': None}，异常类名：DouyinCrawler
+

@@ -1,0 +1,104 @@
+bark:
+  autoCopy: 1
+  badge: 1
+  body: ''
+  call: 0
+  copy: ''
+  group: "F2\u4E0B\u8F7D\u7EDF\u8BA1"
+  icon: https://f2.wiki/f2-logo-with-shadow.png
+  isArchive: 1
+  key: ''
+  level: active
+  mode: get
+  retry: 3
+  ringtones: 1
+  sound: birdsong
+  title: F2
+  token: ''
+  url: https://f2.wiki/
+  volume: 5
+douyin:
+  cookie: SearchMultiColumnLandingAbVer=1; my_rd=2; SEARCH_RESULT_LIST_TYPE=%22multi%22;
+    d_ticket=da349f96a6c42900398a15190b240cefb0f08; login_time=1766554474367; passport_assist_user=CjyPIXX9j1awqUILhe8Sn1m7NQGMcfFx-6D_kwDxGi2wdGKduCBY8O6ES_MH_1xk_OdedSmkoT1jbBcPrYcaSgo8AAAAAAAAAAAAAE_eyCNlnqLcujAo9hrAXCItOr06lcWDDqNEbGvXaxaBOgr6LlG3I2ZrfEhtaqEqPFJXEPCDhQ4Yia_WVCABIgEDcnfOaA%3D%3D;
+    SEARCH_UN_LOGIN_PV_CURR_DAY=%7B%22date%22%3A1772351589392%2C%22count%22%3A1%7D;
+    UIFID_TEMP=749b770aa6a177ba6fbed42b6fcf8269d6ef3c63265bceaf64e3282dcaa6c7321cfe3a385fa42bd2e566127a6a63616ac5186ec21962d17206060464e176396f22c42e31a9e2dbf92673a1e2c88cf649;
+    UIFID=749b770aa6a177ba6fbed42b6fcf8269d6ef3c63265bceaf64e3282dcaa6c732051a52b0005de3e903dc901a5a1343915ca951e8f24abd4542d68288face7778a67b48ae558fa9915a157df8007e791018a9c8b33c0916fd35b78f0fbc97c4ce2f0d80da62b4c7497bfeb66d0595b64c2dc0a02d137fbfab2a5583231e0179ed0011375b968c11c90988bfc581db71bef42165440b3881f149c19ce3a6452b78;
+    manual_theme=%22light%22; theme=%22light%22; __druidClientInfo=JTdCJTIyY2xpZW50V2lkdGglMjIlM0E0MTElMkMlMjJjbGllbnRIZWlnaHQlMjIlM0E1NzclMkMlMjJ3aWR0aCUyMiUzQTQxMSUyQyUyMmhlaWdodCUyMiUzQTU3NyUyQyUyMmRldmljZVBpeGVsUmF0aW8lMjIlM0EyJTJDJTIydXNlckFnZW50JTIyJTNBJTIyTW96aWxsYSUyRjUuMCUyMChNYWNpbnRvc2glM0IlMjBJbnRlbCUyME1hYyUyME9TJTIwWCUyMDEwXzE1XzcpJTIwQXBwbGVXZWJLaXQlMkY1MzcuMzYlMjAoS0hUTUwlMkMlMjBsaWtlJTIwR2Vja28pJTIwQ2hyb21lJTJGMTQ2LjAuMC4wJTIwU2FmYXJpJTJGNTM3LjM2JTIyJTdE;
+    volume_info=%7B%22isMute%22%3Afalse%2C%22volume%22%3A0.948%2C%22isUserMute%22%3Afalse%7D;
+    is_support_rtm_web_ts=1; publish_badge_show_info=%220%2C0%2C0%2C1776934964524%22;
+    __security_mc_1_s_sdk_cert_key=c31bc790-4fb3-977d; __security_mc_1_s_sdk_crypt_sdk=9e5306f5-4fb8-bb60;
+    __security_mc_1_s_sdk_sign_data_key_web_protect=79278242-40d0-8053; _bd_ticket_crypt_cookie=ac497495efef77036055cf5e5b2d4fe0;
+    __live_version__=%221.1.5.1418%22; passport_csrf_token=92c9bbdb1012b109c98dd334d0a4ce6a;
+    passport_csrf_token_default=92c9bbdb1012b109c98dd334d0a4ce6a; live_can_add_dy_2_desktop=%221%22;
+    live_private_user=0; live_use_vvc=%22false%22; live_debug_info=%7B%22roomId%22%3A%227632480989998074678%22%2C%22resolution%22%3A%7B%22width%22%3A480%2C%22height%22%3A846%7D%2C%22fps%22%3A2%2C%22audioDataRate%22%3A0%2C%22speed%22%3A%7B%22totalByteSize%22%3A25474903%2C%22currentSpeed%22%3A138%2C%22avgSpeed%22%3A1104000%2C%22recentSpeed%22%3A1080000%7D%2C%22droppedFrames%22%3A1%2C%22totalFrames%22%3A3966%2C%22videoBuffer%22%3A%5B%5B171.605%2C180.572379%5D%5D%2C%22src%22%3A%22https%3A%2F%2Fpull-flv-l1.douyincdn.com%2Fstage%2Fstream-407487891182714910_Stage0T000ld5.flv%3Farch_hrchy%3Dw1%26exp_hrchy%3Dw1%26keeptime%3D00093a80%26major_anchor_level%3Dcommon%26neq%3D1%26t_id%3D037-20260425104416E3878A293032DB0D7700-AD1B5A%26unique_id%3Dstream-407487891182714910_30_flv_Stage0T000ld5%26wsSecret%3Da1910b73b6ce146d6274d74efd78e467%26wsTime%3D69ec2a80%26_session_id%3D037-20260425104416E3878A293032DB0D7700-2uOSGo.1777085060420.42925%26rsi%3D1%26abr_pts%3D-800%22%2C%22linkmicInfo%22%3A%7B%22uiLayout%22%3A0%2C%22playModes%22%3A%5B%5D%2C%22allDevices%22%3A%22%E8%BF%9E%E7%BA%BF%E8%AE%BE%E5%A4%87%EF%BC%9A%E7%94%B3%E8%AF%B7%E8%BF%9E%E7%BA%BF%E5%90%8E%E6%89%8D%E8%8E%B7%E5%8F%96%22%2C%22audioInputs%22%3A%5B%5D%2C%22videoInputs%22%3A%5B%5D%7D%2C%22href%22%3A%22https%3A%2F%2Flive.douyin.com%2F777256361420%3Fanchor_id%3D106016632075%22%7D;
+    has_biz_token=false; is_staff_user=false; session_tlb_tag=sttt%7C16%7CbYMduLA5qeeKtXnaaKmyMf________-sNUnbUsBXdz9Puy-u9VEA80-oIuGmRm6QFTRPFFkeGpE%3D;
+    sessionid=6d831db8b039a9e78ab579da68a9b231; sessionid_ss=6d831db8b039a9e78ab579da68a9b231;
+    sid_guard=6d831db8b039a9e78ab579da68a9b231%7C1777094397%7C5184000%7CWed%2C+24-Jun-2026+05%3A19%3A57+GMT;
+    sid_tt=6d831db8b039a9e78ab579da68a9b231; sid_ucp_v1=1.0.0-KDViNTYxZmUxZDMwMGQyOGMwMWQ4NDM5MjFjZTRhZmFlOWIzN2EyMjEKHwjP__HH4QIQ_Z2xzwYY7zEgDDCMsofVBTgFQPsHSAQaAmxxIiA2ZDgzMWRiOGIwMzlhOWU3OGFiNTc5ZGE2OGE5YjIzMQ;
+    ssid_ucp_v1=1.0.0-KDViNTYxZmUxZDMwMGQyOGMwMWQ4NDM5MjFjZTRhZmFlOWIzN2EyMjEKHwjP__HH4QIQ_Z2xzwYY7zEgDDCMsofVBTgFQPsHSAQaAmxxIiA2ZDgzMWRiOGIwMzlhOWU3OGFiNTc5ZGE2OGE5YjIzMQ;
+    uid_tt=6a4a722eb59bdf0bb8d3b83b915c739a; uid_tt_ss=6a4a722eb59bdf0bb8d3b83b915c739a;
+    playRecommendGuideTagCount=7; totalRecommendGuideTagCount=12; FOLLOW_LIVE_POINT_INFO=%22MS4wLjABAAAAXCtT_fpAEvLBcyS1U8wWt_HD_HdKbhl6a-QP-BoU2Ss%2F1777132800000%2F0%2F0%2F1777104895680%22;
+    FOLLOW_NUMBER_YELLOW_POINT_INFO=%22MS4wLjABAAAAXCtT_fpAEvLBcyS1U8wWt_HD_HdKbhl6a-QP-BoU2Ss%2F1777132800000%2F0%2F0%2F0%22;
+    bit_env=of7CHweH269jTN0FTWpm6MBcCpyAKefPNRJen2q0cesXmF1OnOv-PMzlMDCECQFLFIqOmr4pWFtlPLHAu35NVuACKdrlPp5wjR58Ytuekd1UPw7mRyuQR2C-0ldMeoglJ5qaY18fFtU_MvyRkrbOh6I1zOBOIhVGXXwzJqrfFhiJu9UX27jAVh1D8tPe2n1Yve46vdyovIV_I4UzYmBn0vOLBvS9ghbYsisQpjaceTgU85BxeihnDPcsM4SerqTlzU5K3dVD7mgsKpgMeTduGbwLyF8a3_TlXOVoNDBZAOY0A2XSaj70O2r_pDw20Rx8aMFzTVOVLosB0gOWMRyQaAOJNvABt3jFqWnZQDagdD7mEmf0-d6CWyEsbHD6m2RGzx6mOS_MLzzNf-DvOBGs1LddgrrTZPOxs8nUpIbqeZLiK0Srk80tGCQgMmqhYO_ceQwSFRy660yL8LCK-Yb17OKEbd4bgtoY1DhNdldWk7pvl_FLbXnmeYiyhxs9vAo1qOe9XfjUnRJvs54GAS1to1rG_iUfWdQT42ZNdG2BH1c%3D;
+    gulu_source_res=eyJwX2luIjoiMDNiNGFjMGRiMWQ0ZmZiNTUwZTYyMjRmZTA0MTNhMGIwY2QzNjQ1MzQxNDMwNTlhYjI4MjIzZGNjYzQ0MjAxZCJ9;
+    passport_auth_mix_state=wb46lulja1ooywdrejm3fhp6lw6wcwm2; sdk_source_info=7e276470716a68645a606960273f276364697660272927676c715a6d6069756077273f276364697660272927666d776a68605a607d71606b766c6a6b5a7666776c7571273f275e58272927666a6b766a69605a696c6061273f27636469766027292762696a6764695a7364776c6467696076273f275e582729277672715a646971273f2763646976602729277f6b5a666475273f2763646976602729276d6a6e5a6b6a716c273f2763646976602729276c6b6f5a7f6367273f27636469766027292771273f2734323230303030323432323234272927676c715a75776a716a666a69273f2763646976602778;
+    PhoneResumeUidCacheV1=%7B%2294908481487%22%3A%7B%22time%22%3A1777175558975%2C%22noClick%22%3A3%7D%7D;
+    enter_pc_once=1; stream_player_status_params=%22%7B%5C%22is_auto_play%5C%22%3A0%2C%5C%22is_full_screen%5C%22%3A0%2C%5C%22is_full_webscreen%5C%22%3A0%2C%5C%22is_mute%5C%22%3A0%2C%5C%22is_speed%5C%22%3A1%2C%5C%22is_visible%5C%22%3A0%7D%22;
+    SelfTabRedDotControl=%5B%7B%22id%22%3A%227584646880634603572%22%2C%22u%22%3A29%2C%22c%22%3A0%7D%2C%7B%22id%22%3A%227523514035803785255%22%2C%22u%22%3A69%2C%22c%22%3A0%7D%2C%7B%22id%22%3A%227631159433434941491%22%2C%22u%22%3A10%2C%22c%22%3A0%7D%2C%7B%22id%22%3A%227473488293745657897%22%2C%22u%22%3A69%2C%22c%22%3A0%7D%2C%7B%22id%22%3A%227580316593410803758%22%2C%22u%22%3A83%2C%22c%22%3A0%7D%2C%7B%22id%22%3A%227601108973680330798%22%2C%22u%22%3A11%2C%22c%22%3A0%7D%2C%7B%22id%22%3A%227093011569881139231%22%2C%22u%22%3A49%2C%22c%22%3A0%7D%2C%7B%22id%22%3A%227548078213625301032%22%2C%22u%22%3A3%2C%22c%22%3A0%7D%5D;
+    bd_ticket_guard_client_data=eyJiZC10aWNrZXQtZ3VhcmQtdmVyc2lvbiI6MiwiYmQtdGlja2V0LWd1YXJkLWl0ZXJhdGlvbi12ZXJzaW9uIjoxLCJiZC10aWNrZXQtZ3VhcmQtcmVlLXB1YmxpYy1rZXkiOiJCQ0d2Zmp0NHpDQ1doS2JLS2hvTlZzVWltRUlwUHVYQkJEWG83ckZmQjFpdjJlTmZpdUlQN05XRXlyUE9OTWY3SFQ3ZnVKMUg0UVBBWEI2WVEvUDlJSWM9IiwiYmQtdGlja2V0LWd1YXJkLXdlYi12ZXJzaW9uIjoyfQ%3D%3D;
+    bd_ticket_guard_client_data_v2=eyJyZWVfcHVibGljX2tleSI6IkJDR3ZmanQ0ekNDV2hLYktLaG9OVnNVaW1FSXBQdVhCQkRYbzdyRmZCMWl2MmVOZml1SVA3TldFeXJQT05NZjdIVDdmdUoxSDRRUEFYQjZZUS9QOUlJYz0iLCJ0c19zaWduIjoidHMuMi44ZDJhOWNhMDQwMGUzNWVjNzE1MDZlOTBkNGU0MmJhMzIyZTI0MTY5MWVmOWY0MmNhNTU3NGI5ZGE1YzliMzQ4YzRmYmU4N2QyMzE5Y2YwNTMxODYyNGNlZGExNDkxMWNhNDA2ZGVkYmViZWRkYjJlMzBmY2U4ZDRmYTAyNTc1ZCIsInJlcV9jb250ZW50Ijoic2VjX3RzIiwicmVxX3NpZ24iOiJYUk5KdTMrUGE1bHQxNkFuNXN0WmdsQklhV1RiOVNxVDZ4UnhhcGFLcFg4PSIsInNlY190cyI6IiMwL0pyeWpxcVEwWElCS3AxUGdMWGwrRzRSTjBTcFFFNExVVE80cDNvbnYvVE15bXZXSGJOeDYyMllLMk4ifQ%3D%3D;
+    bd_ticket_guard_client_web_domain=2; biz_trace_id=90e518a4; hevc_supported=true;
+    home_can_add_dy_2_desktop=%221%22; is_dash_user=1; odin_tt=4b191b2ad2b55eaa87739c6767e762e8b3813b1ebb7aa9468bc43d5d2675198c0e1d7249ba4afc1983e630a93a9e9f2a4b44dacd54c3b32ca3e0cb4f48b9a7bd1619025eab3cccadc583d832e81cf4bf;
+    strategyABtestKey=%221777175599.891%22; stream_recommend_feed_params=%22%7B%5C%22cookie_enabled%5C%22%3Atrue%2C%5C%22screen_width%5C%22%3A1440%2C%5C%22screen_height%5C%22%3A900%2C%5C%22browser_online%5C%22%3Atrue%2C%5C%22cpu_core_num%5C%22%3A4%2C%5C%22device_memory%5C%22%3A8%2C%5C%22downlink%5C%22%3A10%2C%5C%22effective_type%5C%22%3A%5C%224g%5C%22%2C%5C%22round_trip_time%5C%22%3A50%7D%22;
+    ttwid=1%7CLVW1AP5Pk0eKbtorx9wSG7BVWwhg2F1EddzmeTiQpxo%7C1777175601%7Ce70136f1dfe766ed486e45ed276e3784a45e76eb997231d891d29a4f5484ca71;
+    IsDouyinActive=false; download_guide=%223%2F20260426%2F0%22; __ac_signature=_02B4Z6wo00f01DEaBWwAAIDCAo.zL.42WwwxOgHAAGWxf9;
+    s_v_web_id=verify_modq7q34_5F9clgWy_2jDd_4QZ2_9He2_ItVoIecWZ0l7; fpk1=U2FsdGVkX19DtZWyQcCvGvIvc/K3fse1hYoqKVh/ACnqJ/2l3Px5hQvDo0pghNWhiDyIdWbrA7gI7WBOqWtvXA==;
+    fpk2=b6070f97dd99fd1a1f729156efd61e89; x-hng=lang=en-US&domain=www.douyin.com;
+    device_web_cpu_core=4; device_web_memory_size=8; has_avx2=null; xg_device_score=7.214626225965749;
+    csrf_session_id=4b82031fd29b5d6b62e2cc3e9616bd90; xgplayer_user_id=124573961426;
+    =douyin.com; __ac_nonce=069ed8bfa00499151c02e; dy_sheight=900; dy_swidth=1440
+  lyric: true
+  max_connections: 5
+  max_counts: 0
+  max_retries: 5
+  max_tasks: 10
+  naming: '{create}_{desc}'
+  page_counts: 20
+  path: Download
+  timeout: 10
+tiktok:
+  cookie: ''
+  max_connections: 5
+  max_counts: 0
+  max_retries: 5
+  max_tasks: 5
+  naming: '{create}_{desc}'
+  page_counts: 5
+  path: Download
+  timeout: 10
+twitter:
+  cookie: ''
+  folderize: true
+  interval: all
+  max_connections: 5
+  max_counts: 0
+  max_retries: 5
+  max_tasks: 5
+  mode: one
+  naming: '{create}_{desc}'
+  page_counts: 20
+  path: Download
+  timeout: 10
+weibo:
+  cookie: ''
+  folderize: true
+  interval: all
+  max_connections: 5
+  max_counts: 0
+  max_retries: 5
+  max_tasks: 5
+  mode: post
+  naming: '{create}_{desc}'
+  page_counts: 20
+  path: Download
+  timeout: 10

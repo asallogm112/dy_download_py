@@ -1,0 +1,31 @@
+2026-04-21 14:25:57,414 - f2 - INFO - 处理作品: 7630029893119771897 数据
+2026-04-21 14:26:01,202 - f2 - ERROR - HTTP状态错误：Client error '405 Method Not Allowed' for url 'https://api.day.app/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/405, URL：https://api.day.app/, 尝试次数：1
+2026-04-21 14:26:01,208 - f2 - ERROR - 请前往QA文档 https://f2.wiki/faq 查看相关帮助
+2026-04-21 14:26:01,210 - f2 - ERROR - Bark 通知发送失败，请检查 key 和网络连接：HTTP状态码错误： Status Code: 405
+2026-04-21 14:26:05,752 - f2 - INFO - 处理作品: 7629226930285520613 数据
+2026-04-21 14:26:06,738 - f2 - ERROR - HTTP状态错误：Client error '405 Method Not Allowed' for url 'https://api.day.app/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/405, URL：https://api.day.app/, 尝试次数：1
+2026-04-21 14:26:06,740 - f2 - ERROR - 请前往QA文档 https://f2.wiki/faq 查看相关帮助
+2026-04-21 14:26:06,742 - f2 - ERROR - Bark 通知发送失败，请检查 key 和网络连接：HTTP状态码错误： Status Code: 405
+2026-04-21 14:26:27,532 - f2 - INFO - 处理作品: 7610095193098542437 数据
+2026-04-21 14:26:28,817 - f2 - ERROR - HTTP状态错误：Client error '405 Method Not Allowed' for url 'https://api.day.app/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/405, URL：https://api.day.app/, 尝试次数：1
+2026-04-21 14:26:28,819 - f2 - ERROR - 请前往QA文档 https://f2.wiki/faq 查看相关帮助
+2026-04-21 14:26:28,821 - f2 - ERROR - Bark 通知发送失败，请检查 key 和网络连接：HTTP状态码错误： Status Code: 405
+2026-04-21 14:26:40,788 - f2 - INFO - 处理作品: 7573094616750051834 数据
+2026-04-21 14:26:41,803 - f2 - ERROR - HTTP状态错误：Client error '405 Method Not Allowed' for url 'https://api.day.app/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/405, URL：https://api.day.app/, 尝试次数：1
+2026-04-21 14:26:41,805 - f2 - ERROR - 请前往QA文档 https://f2.wiki/faq 查看相关帮助
+2026-04-21 14:26:41,806 - f2 - ERROR - Bark 通知发送失败，请检查 key 和网络连接：HTTP状态码错误： Status Code: 405
+2026-04-21 14:26:44,310 - f2 - INFO - 处理作品: 7572907953910508986 数据
+2026-04-21 14:26:45,337 - f2 - ERROR - HTTP状态错误：Client error '405 Method Not Allowed' for url 'https://api.day.app/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/405, URL：https://api.day.app/, 尝试次数：1
+2026-04-21 14:26:45,341 - f2 - ERROR - 请前往QA文档 https://f2.wiki/faq 查看相关帮助
+2026-04-21 14:26:45,343 - f2 - ERROR - Bark 通知发送失败，请检查 key 和网络连接：HTTP状态码错误： Status Code: 405
+2026-04-21 14:27:13,135 - f2 - INFO - 处理作品: 7610095193098542437 数据
+2026-04-21 14:27:16,440 - f2 - INFO - 处理作品: 7609425071246419045 数据
+2026-04-21 14:28:21,266 - f2 - ERROR - 请前往QA文档 https://f2.wiki/faq 查看相关帮助
+2026-04-21 14:28:21,269 - f2 - ERROR - Bark 通知发送失败，请检查 key 和网络连接：连接端点失败，检查网络环境或代理：https://api.day.app/ 代理：{'http://': '', 'https://': ''} 类名：BarkCrawler 异常详细信息：
+2026-04-21 14:28:24,455 - f2 - ERROR - 请前往QA文档 https://f2.wiki/faq 查看相关帮助
+2026-04-21 14:28:24,458 - f2 - ERROR - Bark 通知发送失败，请检查 key 和网络连接：连接端点失败，检查网络环境或代理：https://api.day.app/ 代理：{'http://': '', 'https://': ''} 类名：BarkCrawler 异常详细信息：
