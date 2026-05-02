@@ -1,9 +1,0 @@
-2026-04-27 16:50:34,379 - f2 - ERROR - Traceback (most recent call last):
-  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/f2/apps/douyin/utils.py", line 218, in gen_real_msToken
-    response.raise_for_status()
-  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
-    raise HTTPStatusError(message, request=request, response=self)
-httpx.HTTPStatusError: Server error '503 Service Unavailable' for url 'https://mssdk.bytedance.com/web/report'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
-
-2026-04-27 16:50:34,417 - f2 - ERROR - 请前往QA文档 https://f2.wiki/faq 查看相关帮助
